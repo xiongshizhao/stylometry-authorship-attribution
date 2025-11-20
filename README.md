@@ -6,11 +6,11 @@ The project investigates whether function-word-based stylometry can reliably dis
 
 ### Authors
 - Jingqi He  
-  Email: [j.he-40@sms.ed.ac.uk](mailto:j.he-40@sms.ed.ac.uk)  
+  Email: [kikihe2003@outlook.com](mailto:kikihe2003@outlook.com)  
 - Rongzhi Chen  
-  Email: [r.chen-52@sms.ed.ac.uk](mailto:r.chen-52@sms.ed.ac.uk)  
+  Email: [Rongzhichen@outlook.com](mailto:Rongzhichen@outlook.com)  
 - Shizhao Xiong  
-  Email: [s.xiong-8@sms.ed.ac.uk](mailto:s.xiong-8@sms.ed.ac.uk)  
+  Email: [xiongshizhao@gmail.com](mailto:xiongshizhao@gmai.com)  
 
 ### Supervisor:
 - Gordon J. Ross, Reader at the University of Edinburgh  
